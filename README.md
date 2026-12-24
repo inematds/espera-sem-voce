@@ -29,6 +29,29 @@ Abra o Claude Code ou o Codex na pasta do seu projeto e cole:
 | Aprovação no meio | não (as ordens vão no bilhete) | sim, no portão | não; retomar depois com `/job` |
 | Origem | vigia `continua` (projeto interno, privado) → cópia em [`vigia/`](vigia/) | [inemaccbot](https://github.com/inematds/inemaccbot) | [openpcbotv3](https://github.com/inematds/openpcbotv3) |
 
+## Quanto custa
+
+O guia e o kit são gratuitos, e a espera não gasta IA. Você precisa de um computador ligado e da assinatura do Claude ou do Codex, porque montar o trabalho e terminar a parte final gastam o limite do plano. Confira o preço no site oficial.
+
+- **🧠 IA:** Ajuda a montar o bilhete e a conferência e, quando fica pronto, abre uma conversa nova que termina o trabalho. As duas partes gastam o limite do seu plano.
+- **⚙️ Programa, sem IA:** O vigia confere a cada 5 minutos, a vistoria procura problemas e o teste roda em segundos. Tudo no seu computador, sem gastar IA.
+- **🔌 Serviço externo:** Telegram, opcional, para o aviso no celular. O kit não prevê cobrança por aviso. Se o seu trabalho usa um gerador externo, ele pode cobrar à parte.
+
+## O que vem no kit
+
+Este kit serve para você deixar um trabalho longo esperando sem ficar na frente da tela: o vigia confere, chama uma conversa nova da IA e avisa como terminou. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Vigia](vigia/vigia.py)**: confere se o trabalho ficou pronto e chama uma conversa nova da IA. Avisa se terminou, falhou ou passou do prazo.
+- **[Modelo de bilhete](vigia/CONTINUAR.exemplo.md)**: mostra como escrever à IA nova o que já foi feito, o que falta, as suas ordens e o que ela não pode fazer.
+- **[Vistoria do vigia](vigia/vistoria.py)**: confere se o vigia parou ou se algum trabalho se perdeu, e monta um relatório do dia com as tentativas.
+
+**O que vem junto**
+
+- **[Agendamentos para Linux](vigia/systemd/)**: trazem os horários prontos: vigia a cada 5 minutos, vistoria de hora em hora e relatório às 8h. Falta ajustar o caminho.
+- **[Teste sem IA](vigia/testar.sh)**: simula trabalhos falsos numa pasta temporária e mostra se a espera, os avisos e as novas tentativas funcionam.
+
 ---
 
 ## Instalação técnica

@@ -359,7 +359,7 @@
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Sections">
-    <a href="#jeitos">3 ways</a><a href="#importantes">Questions</a><a href="#comecar">Try it</a><a href="#video">Videos</a><a href="#prova">Measured</a>
+    <a href="#jeitos">3 ways</a><a href="#importantes">Questions</a><a href="#kit">What’s in the kit</a><a href="#comecar">Try it</a><a href="#video">Videos</a><a href="#prova">Measured</a>
   </nav>
   <span class="lang" aria-label="Language">
     <a href="../">PT</a>
@@ -399,7 +399,7 @@
 
 <!-- ========== EM UMA FRASE ========== -->
 <section id="resumo"><div class="wrap"><div class="col">
-  <p class="kicker">In one sentence</p>
+  <p class="kicker">What this kit is for</p>
   <p class="frase"><strong>You want to ask the AI for a long job, go live your life, and get only the alert saying it's over.</strong> This free kit shows the three ways INEMA uses every day to wait with no one watching the screen, and includes one of them ready for you to use:</p>
   <ul class="tres-j">
     <li><b>the watcher</b>: checks from time to time and calls a new AI conversation when the job is ready;</li>
@@ -628,6 +628,28 @@
 </div></section>
 
 <!-- ========== O QUE PRECISA / O QUE NÃO FAZ ========== -->
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<p class="kicker">How much it costs</p>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide and the kit are free, and waiting spends no AI. You need a computer that stays on and a Claude or Codex subscription, because setting up the job and finishing the final part spend your plan's limit. Check the price on the official site.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>Helps set up the note and the check and, when the job is ready, opens a new conversation that finishes the work. Both parts spend your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>The watcher checks every 5 minutes, the inspection looks for problems and the test runs in seconds. All on your computer, spending no AI.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>Telegram, optional, for the phone alert. The kit doesn't expect any charge per alert. If your job uses an external generator, it may charge separately.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Paste the request and choose the way to wait</td><td data-l="Who does it">🧠 AI with you</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model of the open session</td></tr>
+<tr><td data-l="Step">Test the watcher</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Write the note and register the job</td><td data-l="Who does it">🧠 AI with you</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model of the open session</td></tr>
+<tr><td data-l="Step">Wait and check whether it's ready</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Finish the job in a new conversation</td><td data-l="Who does it">🧠 AI on its own</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model"><code>VIGIA_FASE2</code></td></tr>
+<tr><td data-l="Step">Inspect the watcher and put together the daily report</td><td data-l="Who does it">⚙️ program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Get the alert on your phone (optional)</td><td data-l="Who does it">🔌 Telegram</td><td data-l="What it uses">free</td><td data-l="Where to change the model">no model used</td></tr>
+</table></div>
+<p class="cu-n">The kit doesn't lock in a model: <code>VIGIA_FASE2</code> replaces the entire command for the final part and, with the timer, goes in the vigia.service file. A long note and new attempts spend more of your plan.</p>
+</div></section>
+
 <section id="precisa"><div class="wrap">
   <p class="kicker">Before installing</p>
   <h2>What you need, and what the kit doesn't promise</h2>
@@ -654,6 +676,29 @@
 </div></section>
 
 <!-- ========== COMEÇAR ========== -->
+<section id="kit"><div class="wrap">
+<p class="kicker">What’s in the kit</p>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you leave a long job waiting without sitting in front of the screen: the watcher checks, calls a new AI conversation and alerts you to how it ended. You get everything in the list below. It's free and comes in a single folder. You need Python 3.9 or newer, a computer that stays on and, for the final part, a Claude or Codex subscription.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>Watcher</strong><span>checks whether the job is ready and calls a new AI conversation. It alerts you if the job finished, failed or ran past the time limit.</span></div></li>
+<li><div><strong>Note template (in Portuguese)</strong><span>shows how to write to the new AI what has been done, what's left, your orders and what it must not do.</span></div></li>
+<li><div><strong>Watcher inspection</strong><span>checks whether the watcher has stopped or a job has gone missing, and puts together a daily report with the attempts.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>Schedules for Linux</strong><span>come with the times already set: watcher every 5 minutes, inspection every hour and report at 8 a.m. You only need to adjust the path.</span></div></li>
+<li><div><strong>Test without AI</strong><span>simulates fake jobs in a temporary folder and shows whether the waiting, the alerts and the retries work.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
 <section id="comecar"><div class="wrap"><div class="col">
   <p class="kicker">Try it</p>
   <h2>To get started, paste this request into your AI</h2>

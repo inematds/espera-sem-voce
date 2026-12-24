@@ -29,6 +29,29 @@ Open Claude Code or Codex in your project folder and paste:
 | Approval along the way | no (instructions go in the handoff note) | yes, at the gate | no; resume later with `/job` |
 | Source | `continua` watcher (internal, private project) → copy in [`vigia/`](vigia/) | [inemaccbot](https://github.com/inematds/inemaccbot) | [openpcbotv3](https://github.com/inematds/openpcbotv3) |
 
+## How much it costs
+
+The guide and the kit are free, and waiting spends no AI. You need a computer that stays on and a Claude or Codex subscription, because setting up the job and finishing the final part spend your plan's limit. Check the price on the official site.
+
+- **🧠 AI:** Helps set up the note and the check and, when the job is ready, opens a new conversation that finishes the work. Both parts spend your plan's limit.
+- **⚙️ Software, no AI:** The watcher checks every 5 minutes, the inspection looks for problems and the test runs in seconds. All on your computer, spending no AI.
+- **🔌 External service:** Telegram, optional, for the phone alert. The kit doesn't expect any charge per alert. If your job uses an external generator, it may charge separately.
+
+## What’s in the kit
+
+This kit helps you leave a long job waiting without sitting in front of the screen: the watcher checks, calls a new AI conversation and alerts you to how it ended. Here’s what you get:
+
+**The main pieces**
+
+- **[Watcher](vigia/vigia.py)**: checks whether the job is ready and calls a new AI conversation. It alerts you if the job finished, failed or ran past the time limit.
+- **[Note template (in Portuguese)](vigia/CONTINUAR.exemplo.md)**: shows how to write to the new AI what has been done, what's left, your orders and what it must not do.
+- **[Watcher inspection](vigia/vistoria.py)**: checks whether the watcher has stopped or a job has gone missing, and puts together a daily report with the attempts.
+
+**What comes with it**
+
+- **[Schedules for Linux](vigia/systemd/)**: come with the times already set: watcher every 5 minutes, inspection every hour and report at 8 a.m. You only need to adjust the path.
+- **[Test without AI](vigia/testar.sh)**: simulates fake jobs in a temporary folder and shows whether the waiting, the alerts and the retries work.
+
 ---
 
 ## Technical setup

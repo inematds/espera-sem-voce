@@ -29,6 +29,29 @@ Abre Claude Code o Codex en la carpeta de tu proyecto y pega:
 | Aprobación en el medio | no (las órdenes van en la nota) | sí, en la compuerta | no; retomar después con `/job` |
 | Origen | vigía `continua` (proyecto interno, privado) → copia en [`vigia/`](vigia/) | [inemaccbot](https://github.com/inematds/inemaccbot) | [openpcbotv3](https://github.com/inematds/openpcbotv3) |
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos, y la espera no gasta IA. Necesitas una computadora encendida y la suscripción de Claude o de Codex, porque armar el trabajo y terminar la parte final gastan el límite del plan. Revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Ayuda a armar la nota y la comprobación y, cuando está listo, abre una conversación nueva que termina el trabajo. Las dos partes gastan el límite de tu plan.
+- **⚙️ Programa, sin IA:** El vigía revisa cada 5 minutos, la inspección busca problemas y la prueba corre en segundos. Todo en tu computadora, sin gastar IA.
+- **🔌 Servicio externo:** Telegram, opcional, para el aviso en el celular. El kit no contempla cobro por aviso. Si tu trabajo usa un generador externo, este puede cobrar aparte.
+
+## Qué incluye el kit
+
+Este kit te ayuda a dejar un trabajo largo esperando sin quedarte frente a la pantalla: el vigía revisa, llama a una conversación nueva de la IA y avisa cómo terminó. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Vigía](vigia/vigia.py)**: revisa si el trabajo quedó listo y llama a una conversación nueva de la IA. Avisa si terminó, falló o se pasó del plazo.
+- **[Modelo de nota (en portugués)](vigia/CONTINUAR.exemplo.md)**: muestra cómo escribirle a la IA nueva lo que ya se hizo, lo que falta, tus órdenes y lo que no puede hacer.
+- **[Inspección del vigía](vigia/vistoria.py)**: revisa si el vigía se detuvo o si algún trabajo se perdió, y arma un informe del día con los intentos.
+
+**Lo que viene incluido**
+
+- **[Programaciones para Linux](vigia/systemd/)**: traen los horarios listos: vigía cada 5 minutos, inspección cada hora e informe a las 8 h. Falta ajustar la ruta.
+- **[Prueba sin IA](vigia/testar.sh)**: simula trabajos falsos en una carpeta temporal y muestra si la espera, los avisos y los nuevos intentos funcionan.
+
 ---
 
 ## Instalación técnica
